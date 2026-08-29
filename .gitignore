@@ -1,0 +1,37 @@
+# Apple / iOS packages
+*.ipa
+*.mobileprovision
+*.dSYM
+*.xcarchive
+
+# Secrets / local config
+.env
+.env.*
+*.secret
+*.secrets
+
+# Apple temporary / auth artifacts
+*accessKey*
+cookies*
+auth*.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log
+
+# Archives
+*.zip
+*.tar.gz
